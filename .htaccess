@@ -1,0 +1,2 @@
+# Bloqueia acesso web a pastas internas e arquivos ocultos
+RedirectMatch 403 /(config|includes|database|\.git)(/|$)
